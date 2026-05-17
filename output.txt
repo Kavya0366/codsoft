@@ -1,0 +1,2 @@
+Input: 1.0, 2.0, Choice: 1 -> Result: 3.0
+Input: 1.0, 3.0, Choice: 1 -> Result: 4.0
